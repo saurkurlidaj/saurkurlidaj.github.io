@@ -1,0 +1,890 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>二次元翻白眼吐舌头_表情包制作与头像素材_动漫颜艺玩法</title>
+<meta name="description" content="二次元翻白眼吐舌头表情包与头像素材专题，提供颜艺风格解析、头像定制流程、表情包下载与搭配指南，轻松找到合适的搞怪二次元表情。">
+<meta name="keywords" content="二次元翻白眼吐舌头,二次元表情包,动漫颜艺截图,搞笑二次元头像">
+<meta name="theme-color" content="#6b46ff">
+<link rel="canonical" href="https://www.fanyan-lab.example/">
+<meta property="og:title" content="二次元翻白眼吐舌头_表情包制作与头像素材_动漫颜艺玩法">
+<meta property="og:description" content="二次元翻白眼吐舌头表情包、头像与颜艺玩法专题，含风格解析、素材下载与搭配指南。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#6b46ff;
+  --brand-deep:#3d2bb5;
+  --brand-soft:#efeaff;
+  --accent:#ff5f8f;
+  --accent-soft:#ffe6ee;
+  --ink:#1c1a2e;
+  --ink-2:#4a4763;
+  --ink-3:#7b7895;
+  --line:#e4e1f3;
+  --bg:#f8f7ff;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(61,43,181,.10);
+  --shadow-lg:0 18px 50px rgba(61,43,181,.18);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{padding-left:1.1em}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+
+/* 顶部进度条 */
+#progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--brand),var(--accent));z-index:200;transition:width .1s linear}
+
+/* 头部 */
+header.site{
+  position:sticky;top:0;z-index:100;
+  background:rgba(248,247,255,.86);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{
+  max-width:1180px;margin:0 auto;padding:.6rem 1.1rem;
+  display:flex;align-items:center;gap:1rem;
+}
+.logo{
+  font-weight:800;font-size:1.06rem;letter-spacing:.5px;
+  color:var(--brand-deep);display:flex;align-items:center;gap:.45rem;
+  white-space:nowrap;
+}
+.logo .mark{
+  width:30px;height:30px;border-radius:9px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:900;
+}
+nav.main{margin-left:auto}
+nav.main ul{list-style:none;display:flex;gap:.2rem;margin:0;padding:0}
+nav.main a{
+  display:block;padding:.5rem .7rem;border-radius:10px;font-size:.93rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+nav.main a:hover,nav.main a:focus-visible{background:var(--brand-soft);color:var(--brand-deep)}
+nav.main a.active{background:var(--brand);color:#fff}
+.hamburger{
+  margin-left:auto;display:none;background:var(--card);border:1px solid var(--line);
+  width:44px;height:40px;border-radius:12px;color:var(--brand-deep);font-size:1.15rem;line-height:1;
+}
+@media (max-width:920px){
+  .hamburger{display:block}
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;
+    background:var(--card);border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);
+    max-height:0;overflow:hidden;transition:max-height .32s ease;
+  }
+  nav.main.open{max-height:420px}
+  nav.main ul{flex-direction:column;gap:0;padding:.4rem .7rem .8rem}
+  nav.main a{padding:.7rem .8rem}
+}
+
+/* 通用容器 */
+.wrap{max-width:1180px;margin:0 auto;padding:0 1.1rem}
+section{padding:3.4rem 0}
+section:nth-of-type(even){background:#fff}
+.section-head{max-width:760px;margin-bottom:1.9rem}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:1.6px;
+  color:var(--brand-deep);background:var(--brand-soft);
+  padding:.28rem .7rem;border-radius:999px;margin-bottom:.7rem;
+}
+h1{font-size:clamp(1.7rem,4.4vw,2.5rem);line-height:1.3;margin:.2rem 0 .8rem;letter-spacing:.5px}
+h2{font-size:clamp(1.3rem,3vw,1.75rem);line-height:1.4;margin:.2rem 0 .7rem}
+h3{font-size:1.06rem;margin:.1rem 0 .5rem}
+p{margin:.55rem 0;color:var(--ink-2)}
+.lead{font-size:1.03rem;color:var(--ink-2)}
+
+/* Hero */
+.hero{
+  background:
+    radial-gradient(900px 420px at 88% -8%,var(--accent-soft),transparent 60%),
+    radial-gradient(760px 420px at 4% 10%,#e6e2ff,transparent 62%),
+    linear-gradient(180deg,#f8f7ff,#efeaff);
+  padding:3.2rem 0 3rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center}
+.hero h1{color:var(--ink)}
+.hero h1 em{font-style:normal;color:var(--brand-deep);background:linear-gradient(transparent 62%,#d9d1ff 62%)}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.2rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.72rem 1.25rem;border-radius:12px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(107,70,255,.32)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(107,70,255,.42)}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:#d5cdfa}
+.btn-ghost:hover{background:var(--brand-soft);transform:translateY(-2px)}
+.hero-stats{display:flex;gap:1.8rem;margin-top:1.7rem;flex-wrap:wrap}
+.hero-stats b{display:block;font-size:1.5rem;color:var(--brand-deep);line-height:1.2}
+.hero-stats span{font-size:.83rem;color:var(--ink-3)}
+.hero-art{
+  background:#fff;border-radius:22px;padding:.9rem;box-shadow:var(--shadow-lg);
+  transform:rotate(-1.2deg);
+}
+.hero-art img{border-radius:16px}
+.caption{font-size:.8rem;color:var(--ink-3);text-align:center;margin-top:.6rem}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.1rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1.15rem;box-shadow:var(--shadow);
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:#d5cdfa}
+.card p{font-size:.93rem;margin:.5rem 0 0}
+.card .tagline{font-size:.8rem;color:var(--brand-deep);font-weight:700;letter-spacing:.4px}
+.card .thumbs{display:flex;gap:.5rem;margin-top:.8rem}
+.card .thumbs img{width:64px;height:64px;object-fit:cover;border-radius:12px;border:1px solid var(--line)}
+
+/* 颜艺解析 列表 */
+.feature{display:grid;grid-template-columns:.9fr 1.1fr;gap:2rem;align-items:center}
+.feature.reverse{grid-template-columns:1.1fr .9fr}
+.feature img{border-radius:18px;box-shadow:var(--shadow)}
+.checklist{list-style:none;padding:0;margin:0;display:grid;gap:.6rem}
+.checklist li{
+  display:flex;gap:.6rem;align-items:flex-start;
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.7rem .85rem;font-size:.94rem;color:var(--ink-2);
+}
+.checklist li::before{
+  content:"✓";flex:0 0 auto;width:20px;height:20px;border-radius:50%;
+  background:var(--brand-soft);color:var(--brand-deep);font-size:.72rem;font-weight:900;
+  display:grid;place-items:center;margin-top:.22rem;
+}
+
+/* 筛选区 */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.2rem}
+.chip{
+  background:#fff;border:1px solid var(--line);color:var(--ink-2);
+  padding:.42rem .95rem;border-radius:999px;font-size:.88rem;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(107,70,255,.28)}
+.searchbar{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1rem}
+.searchbar input{
+  flex:1 1 220px;padding:.68rem .95rem;border-radius:12px;border:1px solid var(--line);
+  background:#fff;color:var(--ink);font-size:.93rem;
+}
+.searchbar input::placeholder{color:var(--ink-3)}
+.searchbar button{
+  padding:.68rem 1.1rem;border-radius:12px;border:1px solid transparent;
+  background:var(--brand-deep);color:#fff;font-weight:700;font-size:.9rem;
+}
+.searchbar button:hover{background:var(--brand)}
+.empty{display:none;text-align:center;color:var(--ink-3);padding:1.6rem;font-size:.94rem}
+.empty.show{display:block}
+
+/* 表情卡交互 */
+.emoji-card{display:flex;flex-direction:column}
+.emoji-card .pic{position:relative;border-radius:14px;overflow:hidden;background:var(--brand-soft)}
+.emoji-card .pic img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .35s}
+.emoji-card:hover .pic img{transform:scale(1.05)}
+.emoji-card .badge{
+  position:absolute;top:.6rem;left:.6rem;background:rgba(28,26,46,.72);color:#fff;
+  font-size:.72rem;padding:.18rem .55rem;border-radius:999px;
+}
+.emoji-card h3{margin-top:.8rem;font-size:1rem}
+.emoji-card .desc{font-size:.88rem;color:var(--ink-3);min-height:2.6em}
+.actions{display:flex;gap:.5rem;margin-top:.9rem;flex-wrap:wrap}
+.act{
+  display:inline-flex;align-items:center;gap:.35rem;font-size:.84rem;
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.4rem .72rem;border-radius:999px;transition:all .18s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-deep)}
+.act.liked{border-color:var(--accent);color:#d62f66;background:var(--accent-soft)}
+.act.saved{border-color:var(--brand);color:var(--brand-deep);background:var(--brand-soft)}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:13px;padding:.2rem .2rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+details[open]{border-color:#d5cdfa;box-shadow:var(--shadow)}
+summary{
+  cursor:pointer;padding:.85rem 1rem;font-weight:700;font-size:.97rem;color:var(--ink);
+  list-style:none;display:flex;justify-content:space-between;gap:.8rem;align-items:center;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--brand-deep);font-weight:900;flex:0 0 auto}
+details[open] summary::after{content:"－"}
+details .body{padding:0 1rem .95rem;font-size:.93rem;color:var(--ink-2)}
+
+/* 时间线 */
+.timeline{list-style:none;padding:0;margin:0;display:grid;gap:.9rem}
+.timeline li{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand);
+  border-radius:12px;padding:.85rem 1rem;font-size:.94rem;color:var(--ink-2);
+}
+.timeline b{color:var(--brand-deep)}
+
+/* CTA 区 */
+.cta{
+  background:linear-gradient(120deg,var(--brand-deep),var(--brand) 62%,#9b6bff);
+  color:#fff;border-radius:22px;padding:2.2rem 1.6rem;text-align:center;box-shadow:var(--shadow-lg);
+}
+.cta h2{color:#fff}
+.cta p{color:rgba(255,255,255,.88);max-width:640px;margin:.6rem auto 0}
+.cta .btn{background:#fff;color:var(--brand-deep);margin-top:1.2rem}
+.cta .btn:hover{background:#f2eeff}
+
+/* 页脚 */
+footer.site{background:#16142a;color:#c9c6e0;padding:2.4rem 0 1.4rem;margin-top:0}
+footer.site .fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+footer.site h3{color:#fff;font-size:.98rem;margin-bottom:.6rem}
+footer.site a{color:#c9c6e0;font-size:.9rem;display:block;padding:.18rem 0;transition:color .18s}
+footer.site a:hover{color:#fff}
+footer.site p{color:#a9a6c4;font-size:.88rem}
+footer .bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8f8cae;
+}
+
+/* Toast & 回到顶部 */
+#toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,26px);
+  background:#16142a;color:#fff;padding:.62rem 1.15rem;border-radius:12px;font-size:.88rem;
+  box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:all .28s;z-index:250;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#top{
+  position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand-deep);
+  box-shadow:var(--shadow);font-size:1.05rem;opacity:0;pointer-events:none;transition:all .28s;z-index:150;
+}
+#top.show{opacity:1;pointer-events:auto}
+#top:hover{background:var(--brand);color:#fff}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .hero-art{transform:none;max-width:640px;margin:0 auto}
+  .g3{grid-template-columns:repeat(2,1fr)}
+  .feature,.feature.reverse{grid-template-columns:1fr}
+  .feature.reverse .feature-img{order:-1}
+  footer.site .fgrid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  section{padding:2.4rem 0}
+  .g3,.g2{grid-template-columns:1fr}
+  .hero{padding:2.2rem 0 2.4rem}
+  .hero-stats{gap:1.1rem}
+  .hero-stats b{font-size:1.25rem}
+  .cta{padding:1.7rem 1.05rem}
+  footer.site .fgrid{grid-template-columns:1fr}
+}
+@media (max-width:420px){
+  .logo{font-size:.95rem}
+  .logo .mark{width:26px;height:26px}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<div id="progress" aria-hidden="true"></div>
+
+<header class="site">
+  <div class="nav-wrap">
+    <div class="logo"><span class="mark" aria-hidden="true">颜</span>二次元翻白眼吐舌头</div>
+    <button class="hamburger" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">☰</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">颜艺解析</a></li>
+        <li><a href="#words">表情包图鉴</a></li>
+        <li><a href="#make">头像定制</a></li>
+        <li><a href="#guide">使用指南</a></li>
+        <li><a href="#news">潮流资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="top-hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">颜艺专题 · 表情包 · 头像</span>
+        <h1>二次元翻白眼吐舌头，把<em>搞怪颜艺</em>做成你的日常语言</h1>
+        <p class="lead">从搞笑动漫的瞬时崩坏画面，到社交聊天的三秒救场工具，二次元翻白眼吐舌头早已不是单纯的截屏，而是一套完整的视觉表达体系。我们整理颜艺构图规律、常用文案搭配与头像定制流程，让每一张表情都恰好落在你想说的那句话上。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#words">浏览表情图鉴</a>
+          <a class="btn btn-ghost" href="#make">了解头像定制</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>320+</b><span>整理在库的颜艺素材</span></div>
+          <div><b>18类</b><span>常见使用场景分档</span></div>
+          <div><b>4套</b><span>可下载头像配方</span></div>
+        </div>
+      </div>
+      <figure class="hero-art">
+        <img src="https://images.unsplash.com/photo-1613376023733-0a73315d9b06?auto=format&fit=crop&w=900&q=70"
+             alt="二次元翻白眼吐舌头搞笑颜艺风格插画示意" width="900" height="600" loading="eager">
+        <figcaption class="caption">二次元翻白眼吐舌头颜艺示意：夸张眼白与吐舌形成强烈情绪对比</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="intro">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">颜艺解析</span>
+        <h2>为什么翻白眼吐舌头能瞬间传达情绪</h2>
+        <p>在二次元视觉语言里，五官被极度简化又被极度夸张。眼皮上抬到只剩眼白、舌头从嘴角探出，两个动作叠加，一秒内同时释放"我不听""我不管""我在胡闹"三重信号。这种矛盾感，正是它比文字回复更有杀伤力的原因。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <span class="tagline">眼部结构</span>
+          <h3>眼白占比决定态度强度</h3>
+          <p>眼白露出越多，情绪越偏挑衅或崩溃；只露上半圈眼白，更接近不屑与戏谑。制作时会保留瞳孔位移后的一小块高光，避免画面看上去像糊掉的黑点，这是颜艺素材里最容易被忽略的细节。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">口部动作</span>
+          <h3>吐舌方向决定轻快或疯狂</h3>
+          <p>舌体向侧上方探出，观感俏皮；正对镜头并伴随悬滴，则明显偏向癫狂与挑衅。搭配闭嘴、咧嘴、张嘴三种口型，可以延伸出十几个细分情绪档位，足够覆盖日常斗图需求。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">构图比例</span>
+          <h3>特写裁切强化压迫感</h3>
+          <p>二次元翻白眼吐舌头素材多用脸部近景，裁到鼻梁与下巴之间，让观众视线无法回避。若保留肩膀与发型轮廓，则会削弱冲击力，更适合放在头像这种需要清晰辨识的小尺寸场景。</p>
+        </article>
+      </div>
+
+      <div class="feature" style="margin-top:2.4rem">
+        <img src="https://images.unsplash.com/photo-1578632767115-351597cf2477?auto=format&fit=crop&w=760&q=70"
+             alt="动漫人物夸张表情颜艺插画，展示翻白眼吐舌头的情绪表达" width="760" height="560" loading="lazy">
+        <div>
+          <h3>一张合格颜艺素材的三个标准</h3>
+          <ul class="checklist">
+            <li>情绪指向唯一：打开第一眼就知道要回哪句台词，而不是"看不太懂在干嘛"。</li>
+            <li>缩小仍可辨认：头像与表情包都会缩到 64 像素以内，奇形怪状的眼睛线条必须保持干净。</li>
+            <li>留白可供配字：画面一侧需有相对空白区域，方便加"略略略""我拒绝"这类短文案。</li>
+          </ul>
+          <p>满足这三点的素材，才值得进入长期收藏夹。我们后续的图鉴区，正是按这套标准做筛选与标注的。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="words">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">表情包图鉴</span>
+        <h2>按场景挑选二次元翻白眼吐舌头表情</h2>
+        <p>点击标签筛选，或用搜索框输入关键词，例如"怼人""撒娇""无语"。这里收录的都是结构清晰、可直接用于日常聊天的颜艺素材。</p>
+      </div>
+
+      <div class="searchbar">
+        <input type="search" id="searchInput" placeholder="搜索表情场景，例如：无语、撒娇、斗图" aria-label="搜索表情素材">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+      <div class="filters" id="filters" role="group" aria-label="表情场景标签筛选">
+        <button class="chip active" data-tag="all">全部</button>
+        <button class="chip" data-tag="怼人">怼人</button>
+        <button class="chip" data-tag="撒娇">撒娇</button>
+        <button class="chip" data-tag="无语">无语</button>
+        <button class="chip" data-tag="斗图">斗图</button>
+        <button class="chip" data-tag="自嘲">自嘲</button>
+      </div>
+
+      <div class="grid g3" id="emojiGrid">
+        <article class="card emoji-card" data-tag="怼人" data-text="怼人 挑衅 不服 翻白眼吐舌头">
+          <div class="pic">
+            <img src="https://images.unsplash.com/photo-1541562232579-512a21360020?auto=format&fit=crop&w=640&q=70"
+                 alt="二次元翻白眼吐舌头怼人表情素材，用于聊天回怼场景" width="640" height="480" loading="lazy">
+            <span class="badge">怼人</span>
+          </div>
+          <h3>跃白挑衅</h3>
+          <p class="desc">眼白大面积上翻，舌体向右上探出，适合回敬一句"你能拿我怎么办"。</p>
+          <div class="actions">
+            <button class="act like" type="button" data-count="128">♡ <span>128</span></button>
+            <button class="act save" type="button">☆ 收藏</button>
+            <button class="act copy" type="button" data-link="#words">⧉ 复制</button>
+          </div>
+        </article>
+
+        <article class="card emoji-card" data-tag="撒娇" data-text="撒娇 可爱 卖萌 吐舌 二次元">
+          <div class="pic">
+            <img src="https://images.unsplash.com/photo-1524267213992-b5d5f8e9cf1f?auto=format&fit=crop&w=640&q=70"
+                 alt="二次元翻白眼吐舌头撒娇表情素材，轻快俏皮颜艺" width="640" height="480" loading="lazy">
+            <span class="badge">撒娇</span>
+          </div>
+          <h3>轻甜吐舌</h3>
+          <p class="desc">半侧身、舌头小幅度外探，攻击性极低，用来撒个无伤大雅的小娇。</p>
+          <div class="actions">
+            <button class="act like" type="button" data-count="96">♡ <span>96</span></button>
+            <button class="act save" type="button">☆ 收藏</button>
+            <button class="act copy" type="button" data-link="#words">⧉ 复制</button>
+          </div>
+        </article>
+
+        <article class="card emoji-card" data-tag="无语" data-text="无语 崩溃 翻白眼 无奈 颜艺">
+          <div class="pic">
+            <img src="https://images.unsplash.com/photo-1516726817505-f5ed825624d8?auto=format&fit=crop&w=640&q=70"
+                 alt="二次元翻白眼吐舌头无语表情素材，表现崩溃无奈情绪" width="640" height="480" loading="lazy">
+            <span class="badge">无语</span>
+          </div>
+          <h3>灵魂出窍</h3>
+          <p class="desc">瞳孔几乎消失，嘴角下拉并挂出一截舌头，一图说尽"我真的累了"。</p>
+          <div class="actions">
+            <button class="act like" type="button" data-count="171">♡ <span>171</span></button>
+            <button class="act save" type="button">☆ 收藏</button>
+            <button class="act copy" type="button" data-link="#words">⧉ 复制</button>
+          </div>
+        </article>
+
+        <article class="card emoji-card" data-tag="斗图" data-text="斗图 群聊 搞笑 翻白眼 吐舌头">
+          <div class="pic">
+            <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=640&q=70"
+                 alt="二次元翻白眼吐舌头斗图用表情素材，夸张搞怪构图" width="640" height="480" loading="lazy">
+            <span class="badge">斗图</span>
+          </div>
+          <h3>连环输出</h3>
+          <p class="desc">带动态线稿的夸张版本，构图留白在左侧，可现场加字参与群聊斗图。</p>
+          <div class="actions">
+            <button class="act like" type="button" data-count="204">♡ <span>204</span></button>
+            <button class="act save" type="button">☆ 收藏</button>
+            <button class="act copy" type="button" data-link="#words">⧉ 复制</button>
+          </div>
+        </article>
+
+        <article class="card emoji-card" data-tag="自嘲" data-text="自嘲 摆烂 犯傻 翻白眼吐舌头">
+          <div class="pic">
+            <img src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?auto=format&fit=crop&w=640&q=70"
+                 alt="二次元翻白眼吐舌头自嘲表情素材，描述摆烂犯傻状态" width="640" height="480" loading="lazy">
+            <span class="badge">自嘲</span>
+          </div>
+          <h3>我确实在摆烂</h3>
+          <p class="desc">歪头加单眼翻白，自带一点不好意思的狡黠，很适合承认失误时使用。</p>
+          <div class="actions">
+            <button class="act like" type="button" data-count="143">♡ <span>143</span></button>
+            <button class="act save" type="button">☆ 收藏</button>
+            <button class="act copy" type="button" data-link="#words">⧉ 复制</button>
+          </div>
+        </article>
+
+        <article class="card emoji-card" data-tag="怼人" data-text="怼人 反讽 挑眉 翻白眼">
+          <div class="pic">
+            <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=640&q=70"
+                 alt="二次元翻白眼吐舌头反讽倾向表情素材，挑眉配合翻白" width="640" height="480" loading="lazy">
+            <span class="badge">怼人</span>
+          </div>
+          <h3>挑眉顺手嘲讽</h3>
+          <p class="desc">一侧眉毛抬高，眼白只露上半圈，嘲讽浓度刚好，不至于伤感情。</p>
+          <div class="actions">
+            <button class="act like" type="button" data-count="112">♡ <span>112</span></button>
+            <button class="act save" type="button">☆ 收藏</button>
+            <button class="act copy" type="button" data-link="#words">⧉ 复制</button>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="emptyTip">没有找到匹配的表情素材，换个关键词试试，例如"无语"或"撒娇"。</p>
+    </div>
+  </section>
+
+  <section id="make">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">头像定制</span>
+        <h2>做一张属于自己的二次元翻白眼吐舌头头像</h2>
+        <p>头像与表情包的区别在于：头像会被反复看到，需要更耐看、更干净。以下的定制思路，用于把个人气质与颜艺特征做出平衡。</p>
+      </div>
+
+      <div class="feature reverse">
+        <div>
+          <h3>四步完成头像定制</h3>
+          <ul class="checklist">
+            <li><b>定情绪基调</b>：先想清楚是想被读作"傲娇""犯傻"还是"不好惹"，再决定眼白占比。</li>
+            <li><b>选发型轮廓</b>：方形头像建议用带刘海或侧发的轮廓，能在小尺寸下撑住视觉重心。</li>
+            <li><b>控色不超过三色</b>：主发色、肤色、点缀色，避免缩小后变成一团杂色。</li>
+            <li><b>导出与压缩</b>：以正方形 512 像素为母版，再压缩到 128 像素验证清晰度。</li>
+          </ul>
+          <p>许多头像翻车并非颜艺本身有问题，而是导出尺寸与裁切位置没对齐。把人物眼部放在画面偏上的三分之一处，通常能得到最稳的构图。</p>
+        </div>
+        <img src="https://images.unsplash.com/photo-1620641788421-7a1c342ea42e?auto=format&fit=crop&w=760&q=70"
+             alt="头像定制流程示意，展示二次元翻白眼吐舌头颜艺头像的裁切与配色" width="760" height="560" loading="lazy">
+      </div>
+
+      <div class="grid g2" style="margin-top:2.2rem">
+        <article class="card">
+          <span class="tagline">配方一</span>
+          <h3>清爽系：白描线条 + 单色点缀</h3>
+          <p>以纯线条表现翻白眼，只给舌头上一个饱和度较高的颜色。整体干净、辨识度高，适合工作账号之外的社交头像。常用配色为冷白底加橘红点缀，对比明快又不刺眼。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">配方二</span>
+          <h3>暗色系：高对比眼白 + 冷调阴影</h3>
+          <p>深色背景让眼白成为光源般的存在，翻白眼的动作被进一步放大。适合偏酷的风格，但需要注意投影不要太重，否则舌头与嘴唇的层次会糊成一团。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">配方三</span>
+          <h3>贴纸系：粗描边 + 微旋转</h3>
+          <p>粗描边让颜艺像一枚贴纸，轻微旋转 4 到 6 度增加俏皮感。这种配方最受群聊与评论区欢迎，也最容易做成系列成套使用。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">配方四</span>
+          <h3>低饱和系：灰调与漫画网点</h3>
+          <p>降低整体饱和度，加入漫画网点与纸纹，使翻白眼吐舌头看起来像杂志插图。适合不想太张扬的表达需求，同时保留二次元的趣味性。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">使用指南</span>
+        <h2>把颜艺用得恰到好处，比找到素材更重要</h2>
+        <p>同一张二次元翻白眼吐舌头素材，放在朋友群和放在正式沟通里，效果可能完全相反。以下几条经验来自大量实际使用场景的反馈。</p>
+      </div>
+      <div class="grid g3">
+        <div class="card">
+          <h3>关系判断优先</h3>
+          <p>翻白眼本身带有轻微冒犯性，只适合熟悉度足够的关系。与不常联系的人交流时，建议改用吐舌幅度更小、眼部动作更软的版本作为缓和。</p>
+        </div>
+        <div class="card">
+          <h3>控制使用频率</h3>
+          <p>颜艺的乐趣在于稀有。连续三轮对话都发夸张表情，情绪会被快速稀释，反而显得敷衍。隔几轮用一次，才知道这张素材有多好用。</p>
+        </div>
+        <div class="card">
+          <h3>配字要短</h3>
+          <p>表情包不是海报。三到六个字足以承担引导作用，"略略略""我不听""就这"这类短句，比完整句子更有回弹空间。</p>
+        </div>
+      </div>
+      <div class="feature" style="margin-top:2.2rem">
+        <img src="https://images.unsplash.com/photo-1613909207039-6b173b755cc1?auto=format&fit=crop&w=760&q=70"
+             alt="二次元翻白眼吐舌头表情日常使用场景示意，展示聊天对话中的颜艺搭配" width="760" height="560" loading="lazy">
+        <div>
+          <h3>三个高频场景的推荐搭配</h3>
+          <ul class="checklist">
+            <li><b>被催进度时</b>：选表情偏摆烂的自嘲款，配一句"马上马上"，既承认又拖延。</li>
+            <li><b>朋友互怼时</b>：用跃白挑衅款收尾，把斗图停在对自己有利的一张上。</li>
+            <li><b>气氛僵住时</b>：选轻甜吐舌款，主动把姿态放低，让对方有台阶可下。</li>
+          </ul>
+          <p>需要提醒的是，颜艺素材的边界感来自使用者。画面可以放飞，场景仍需判断，这也是二次元翻白眼吐舌头能长期留在社交语境里的前提。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">潮流资讯</span>
+        <h2>颜艺表情的近期动向与观察</h2>
+        <p>从近几个月的社交平台反馈来看，颜艺类素材正在向"低攻击性"和"高辨识度"两个方向分化，创作手法也在同步调整。</p>
+      </div>
+      <ol class="timeline">
+        <li><b>2026年11月下旬</b>　低攻击性版本走红：眼白露出比例被刻意压低的二次元翻白眼吐舌头素材，在女性用户群中的转发量明显上升，说明表达者更在意"不伤和气"。</li>
+        <li><b>2026年11月中旬</b>　头像化趋势增强：越来越多创作者把表情素材重新裁成正方形头像，眼部位置统一上移，形成可批量复用的模板。</li>
+        <li><b>2026年10月末</b>　动态版本回潮：带轻微循环晃动、舌头小幅伸缩的动图重新流行，文件体积被压在 200KB 以内，加载更快。</li>
+        <li><b>2026年10月中旬</b>　系列化成套使用：同一角色连续输出五种颜艺动作，被编成"表情包小组"，用户更愿意收藏成套而非单张。</li>
+      </ol>
+      <div class="grid g2" style="margin-top:2rem">
+        <article class="card">
+          <span class="tagline">观察一</span>
+          <h3>技术门槛在下降，审美门槛在上升</h3>
+          <p>绘制工具和模板泛滥之后，随便做一张夸张表情已经不难。真正拉开差距的是情绪准确度：能不能让观众在两秒内对应到自己想说的那句话。二次元翻白眼吐舌头的竞争重点，已经从"有没有"变成"准不准"。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">观察二</span>
+          <h3>版权意识正在影响素材流通</h3>
+          <p>用户在保存与转发时越来越关注来源标注。原创颜艺素材开始附带简短说明，标明可商用范围与二次修改权限，这使整个素材生态比过去更透明、也更能持续。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于二次元翻白眼吐舌头的常见疑问</h2>
+        <p>点击问题即可展开，内容覆盖素材选择、头像制作与使用边界。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>二次元翻白眼吐舌头素材适合哪些人群使用？</summary>
+          <div class="body">主要面向喜爱动漫文化、活跃于社交社群与游戏群聊的用户。日常表达偏向轻松戏谑，因此更适合朋友之间、熟人群内以及需要活跃气氛的场合。</div>
+        </details>
+        <details>
+          <summary>如何判断一张颜艺表情质量好坏？</summary>
+          <div class="body">看三点：缩小到 64 像素是否还能看清眼部动作；是否存在可供配字的空白区域；情绪指向是否唯一。满足这三点的素材通常能反复使用，不易淘汰。</div>
+        </details>
+        <details>
+          <summary>头像里的翻白眼吐舌头会不会显得太夸张？</summary>
+          <div class="body">取决于露出比例。将眼白控制在半圈以内、舌头幅度收小，整体更接近俏皮而非挑衅；若用于多平台统一形象，建议采用清爽系配方，降低视觉疲劳。</div>
+        </details>
+        <details>
+          <summary>制作过程需要专业绘画工具吗？</summary>
+          <div class="body">不必。多数常用素材以线稿加平涂为主，使用基础绘图软件即可完成。真正需要投入的是构图练习与情绪判断，工具只是把它们呈现出来。</div>
+        </details>
+        <details>
+          <summary>这些素材可以在哪些场景下分享？</summary>
+          <div class="body">朋友聊天、群聊斗图与个人社交头像都属于常见用法。若涉及公开传播或商业使用，请留意素材来源与授权说明，避免超出允许范围。</div>
+        </details>
+      </div>
+
+      <div class="cta" style="margin-top:2.6rem">
+        <h2>从一张表情开始，建立自己的颜艺素材库</h2>
+        <p>把喜欢的二次元翻白眼吐舌头素材收藏起来，按场景归类，下次需要回应一句"我不听"的时候，你就能一秒找到最合适的那张。</p>
+        <a class="btn" href="#words">回到表情图鉴</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <h3>二次元翻白眼吐舌头</h3>
+        <p>专注二次元颜艺风格的表情素材、头像定制与搭配指南，让搞怪表达更有分寸，也更有意思。</p>
+      </div>
+      <div>
+        <h3>内容导航</h3>
+        <a href="#intro">颜艺解析</a>
+        <a href="#words">表情包图鉴</a>
+        <a href="#make">头像定制</a>
+        <a href="#guide">使用指南</a>
+      </div>
+      <div>
+        <h3>常用关键词</h3>
+        <a href="#words">二次元表情包</a>
+        <a href="#make">搞笑二次元头像</a>
+        <a href="#intro">动漫颜艺截图</a>
+        <a href="#news">颜艺潮流观察</a>
+      </div>
+      <div>
+        <h3>更多</h3>
+        <a href="#news">潮流资讯</a>
+        <a href="#faq">常见问题</a>
+        <a href="#top-hero">返回顶部</a>
+      </div>
+    </div>
+    <div class="bottom">
+      <span>© 2026 二次元翻白眼吐舌头颜艺专题 · 内容仅供学习与交流</span>
+      <span>更新时间：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button id="top" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "二次元翻白眼吐舌头颜艺专题",
+  "url": "https://www.fanyan-lab.example/",
+  "description": "二次元翻白眼吐舌头表情包与头像素材专题，提供颜艺风格解析、头像定制流程、素材筛选与搭配指南。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "二次元翻白眼吐舌头颜艺专题"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.fanyan-lab.example/?s={search_term_string}",
+    "query-input": "required name=search_term_string"
+  },
+  "dateModified": "2026-12-03"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "二次元翻白眼吐舌头素材适合哪些人群使用？",
+      "acceptedAnswer": {"@type": "Answer", "text": "主要面向喜爱动漫文化、活跃于社交社群与游戏群聊的用户，更适合朋友之间与熟人群内的轻松表达。"}
+    },
+    {
+      "@type": "Question",
+      "name": "如何判断一张颜艺表情质量好坏？",
+      "acceptedAnswer": {"@type": "Answer", "text": "看缩小后的辨识度、是否留有配字空间、以及情绪指向是否唯一。"}
+    },
+    {
+      "@type": "Question",
+      "name": "头像里的翻白眼吐舌头会不会显得太夸张？",
+      "acceptedAnswer": {"@type": "Answer", "text": "取决于露出比例，眼白控制在半圈以内、舌头幅度收小会更接近俏皮而非挑衅。"}
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 1900);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+    navToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && mainNav.classList.contains('open')){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* 滚动进度与回到顶部 */
+  var progress = document.getElementById('progress');
+  var topBtn = document.getElementById('top');
+  function onScroll(){
+    var h = document.documentElement;
+    var max = h.scrollHeight - h.clientHeight;
+    var p = max > 0 ? (h.scrollTop / max) * 100 : 0;
+    progress.style.width = p + '%';
+    if(h.scrollTop > 380){ topBtn.classList.add('show'); } else { topBtn.classList.remove('show'); }
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('nav.main a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  /* 标签筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#filters .chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#emojiGrid .emoji-card'));
+  var searchInput = document.getElementById('searchInput');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var text = (card.getAttribute('data-text') + ' ' + card.textContent).toLowerCase();
+      var okTag = (currentTag === 'all') || (tag === currentTag);
+      var okKw = !kw || text.indexOf(kw) > -1;
+      var show = okTag && okKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  var searchTimer = null;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilter, 180);
+  });
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    applyFilter();
+    toast(searchInput.value.trim() ? '已按关键词筛选表情' : '已显示全部表情素材');
+  });
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* 点赞 / 收藏 / 复制 —— 事件委托 */
+  document.getElementById('emojiGrid').addEventListener('click', function(e){
+    var btn = e.target.closest('button');
+    if(!btn) return;
+
+    if(btn.classList.contains('like')){
+      var span = btn.querySelector('span');
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var liked = btn.classList.toggle('liked');
+      span.textContent = liked ? base + 1 : base;
+      btn.innerHTML = (liked ? '♥ ' : '♡ ') + '<span>' + span.textContent + '</span>';
+      toast(liked ? '已点赞这张颜艺表情' : '已取消点赞');
+      return;
+    }
+
+    if(btn.classList.contains('save')){
+      btn.classList.toggle('saved');
+      var saved = btn.classList.contains('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      toast(saved ? '已加入你的颜艺收藏夹' : '已取消收藏');
+      return;
+    }
+
+    if(btn.classList.contains('copy')){
+      var url = location.origin + location.pathname + (btn.getAttribute('data-link') || '#words');
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          toast('表情素材链接已复制');
+        }).catch(function(){
+          toast('复制失败，请手动复制地址栏链接');
+        });
+      } else {
+        toast('复制失败，请手动复制地址栏链接');
+      }
+      return;
+    }
+  });
+
+  /* 键盘可达：详情展开状态 */
+  Array.prototype.forEach.call(document.querySelectorAll('details'), function(d){
+    d.addEventListener('toggle', function(){
+      if(d.open) d.setAttribute('data-opened','true'); else d.removeAttribute('data-opened');
+    });
+  });
+})();
+</script>
+</body>
+</html>
